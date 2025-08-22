@@ -1,0 +1,4 @@
+requests>=2.0
+beautifulsoup4>=4.6
+markdownify>=0.9
+# Minimal, common libraries for a tiny scraper
